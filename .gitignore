@@ -1,0 +1,28 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Excel/PowerPoint temporary lock files
+~$*.xlsx
+~$*.xls
+~$*.pptx
+~$*.ppt
+
+# Temporary files
+*.tmp
+*.temp
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
